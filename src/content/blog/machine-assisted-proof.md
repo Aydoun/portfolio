@@ -1,14 +1,15 @@
 ---
-title: 'Machine-Assisted Proof'
+title: "Machine-Assisted Proof"
 description: How machines are assisting us in doing modern mathematics.
 date: 2025-07-07
 tags: [Mathematics, Logic, Algorithms, Creativity, Collaboration]
 canonicalUrl: https://medium.com/@mohamed.amine.aydoun/machine-assisted-proof-6ff1ff5aedd6
+cover: ../../assets/blog/machine-assisted-proof.png
 ---
 
 ## Prologue
 
-Every mathematical theory or structure begins with a small leap of faith — an *axiom*, a *postulate*, a seed that cannot itself be proven within the system but is accepted as **self-evident**. From these foundations, the entire edifice is built. *Conjectures*, however, are statements we believe to be true, despite lacking proof.
+Every mathematical theory or structure begins with a small leap of faith — an _axiom_, a _postulate_, a seed that cannot itself be proven within the system but is accepted as **self-evident**. From these foundations, the entire edifice is built. _Conjectures_, however, are statements we believe to be true, despite lacking proof.
 
 The best scientific theories may be overturned by new evidence. In politics, we debate. In history, we interpret. Even in law, we appeal and amend. But in mathematics, once a theorem is correctly established, it remains true **forever**.
 
@@ -18,11 +19,11 @@ One way to answer the question of mathematics’ purpose is to focus on its prac
 
 ## What’s a Proof?
 
-For millennia, mathematics was a slow, precise dance built on intuition, diagrams, and logic. The first formal proofs appear in Euclid’s *Elements*, where geometry was not merely explained but rigorously demonstrated. These proofs took the form of rigorous *narratives*, leading from premises to irrefutable conclusions.
+For millennia, mathematics was a slow, precise dance built on intuition, diagrams, and logic. The first formal proofs appear in Euclid’s _Elements_, where geometry was not merely explained but rigorously demonstrated. These proofs took the form of rigorous _narratives_, leading from premises to irrefutable conclusions.
 
-Over time, the concept grew more abstract. In the early 20th century, David Hilbert — the last polymath — reframed the whole discipline, proposing that mathematics could be treated as a *game* of manipulating meaningless symbols according to strict rules.
+Over time, the concept grew more abstract. In the early 20th century, David Hilbert — the last polymath — reframed the whole discipline, proposing that mathematics could be treated as a _game_ of manipulating meaningless symbols according to strict rules.
 
-> It wasn’t about *what* the symbols meant anymore — just about whether you could **legally** get from one string of symbols to another.
+> It wasn’t about _what_ the symbols meant anymore — just about whether you could **legally** get from one string of symbols to another.
 
 This, in essence, is **formalism**. Under this framework, proofs ceased to be elegant narratives; they became sprawling forests of symbolic logic, too vast for any single mind to verify.
 
@@ -30,7 +31,7 @@ This, in essence, is **formalism**. Under this framework, proofs ceased to be el
 
 We often imagine a mathematical proof as concise, elegant, and crystalline. That era has passed.
 
-Consider Bertrand Russell and Alfred North Whitehead, who spent over a decade constructing a logical foundation for mathematics in *Principia Mathematica*. After 362 pages of dense formalism, they proved that **1 + 1 = 2**.
+Consider Bertrand Russell and Alfred North Whitehead, who spent over a decade constructing a logical foundation for mathematics in _Principia Mathematica_. After 362 pages of dense formalism, they proved that **1 + 1 = 2**.
 
 **The Four Color Theorem** offers another example. Initially, its proof required a computer to check 1,834 graphs; later refinements reduced this to 633.
 
@@ -49,11 +50,11 @@ Faced with proofs too vast for human verification, mathematicians turned to mach
 One might assume that a computer-generated result must be correct. Unfortunately, it’s not so simple. Errors can infiltrate multiple layers:
 
 - **Bugs in the Code**: Human mistakes may arise when translating mathematical reasoning into a programming language.
-- **Bad Input**: Flawed or misrepresented data leads to flawed outputs — the classic *garbage in, garbage out* problem.
+- **Bad Input**: Flawed or misrepresented data leads to flawed outputs — the classic _garbage in, garbage out_ problem.
 - **Compilers**: The programs that translate human-written code into machine-readable instructions can also be sources of error. When the stakes are high, trust must be earned.
 - **Hardware Errors**: In large-scale computations, bit-flipping due to radiation is a real concern, especially in distributed systems.
 
-This blurs the line between *doing* mathematics and *programming* it. In some fields, without a computer algebra system, you’re not even in the game. The research community now sees machines as partners, not rivals — a collaboration pushing the boundaries of possibility.
+This blurs the line between _doing_ mathematics and _programming_ it. In some fields, without a computer algebra system, you’re not even in the game. The research community now sees machines as partners, not rivals — a collaboration pushing the boundaries of possibility.
 
 ## The New Mathematician
 
@@ -73,7 +74,7 @@ In this hybrid workflow, tasks distribute dynamically: one tool proposes, anothe
 
 This paradigm also revolutionizes education. Proof assistants could power interactive textbooks, allowing readers to expand or collapse steps, navigate sub-results, or inspect the mechanized logic behind each conclusion.
 
-Currently, this cross-collaboration remains fragmented and immature. But emerging models suggest its future lies not in a single monolithic tool but in *orchestration* — a synergy of specialized components.
+Currently, this cross-collaboration remains fragmented and immature. But emerging models suggest its future lies not in a single monolithic tool but in _orchestration_ — a synergy of specialized components.
 
 ## The Looming Risk of Idiocracy
 

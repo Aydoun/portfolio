@@ -1,14 +1,15 @@
 ---
-title: 'The Shift From Julian to Gregorian Calendar'
+title: "The Shift From Julian to Gregorian Calendar"
 description: How Rome's drifting lunar calendar became the Julian calendar, why it still drifted, and how the Gregorian reform of 1582 fixed it.
 date: 2025-03-11
 tags: [Roman Empire, Catholic, Calendar, Time]
 canonicalUrl: https://medium.com/@mohamed.amine.aydoun/julian-to-gregorian-shift-202815ae7b03
+cover: ../../assets/blog/julius.webp
 ---
 
 ## Foundations
 
-Julius Caesar, a leader of the influential *gens Julia*, an ancient Roman family claiming divine descent from Venus through Aeneas, introduced the Julian Calendar in 46 BCE, which served as a lasting correction to Rome’s previous lunar-based system.
+Julius Caesar, a leader of the influential _gens Julia_, an ancient Roman family claiming divine descent from Venus through Aeneas, introduced the Julian Calendar in 46 BCE, which served as a lasting correction to Rome’s previous lunar-based system.
 
 By observing the movements of celestial bodies in the sky, humans have been able to detect various cycles and define natural units of time, such as months and years. The seasonal cycle is particularly important due to its role in predicting planting and harvesting.
 
@@ -20,7 +21,7 @@ Originally, the Roman calendar had only 10 months, starting in March and ending 
 
 ### Corrupted Lunar Drifts
 
-Generally speaking, a lunar year is about 11 days shorter than a solar year, so the calendar quickly fell out of sync with the seasons. To address this issue a group of powerful priests called the *Pontifices*, were responsible for adding extra days or months to adjust the calendar.
+Generally speaking, a lunar year is about 11 days shorter than a solar year, so the calendar quickly fell out of sync with the seasons. To address this issue a group of powerful priests called the _Pontifices_, were responsible for adding extra days or months to adjust the calendar.
 
 However, this process was not only ineffective, but it also gave the priests too much control, leading to the calendar being manipulated for political reasons, such as extending or shortening years to benefit allies in office.
 
@@ -28,7 +29,7 @@ Some years had as many as 378 days, while others were far too short. By the firs
 
 ### The Egyptian Rescue
 
-Julius Caesar took it upon himself, as *pontifex maximus* (chief priest), to introduce a more stable system. After his campaigns in Egypt, he consulted with Alexandrian astronomers, who advised him on the advantages of a solar-based calendar.
+Julius Caesar took it upon himself, as _pontifex maximus_ (chief priest), to introduce a more stable system. After his campaigns in Egypt, he consulted with Alexandrian astronomers, who advised him on the advantages of a solar-based calendar.
 
 The Egyptians had observed that the star Sirius (Sothis) rose just before sunrise every 365.25 days, coinciding with the annual Nile flood, a crucial event for agriculture.
 
@@ -45,7 +46,7 @@ In an effort to bring more stability and to end the manipulations of the priests
 
 - A year was standardized to 365 days, abandoning lunar cycles.
 - The year was divided into 12 months with fixed lengths.
-- The month *Quintilis* was renamed July in honor of the Julii family.
+- The month _Quintilis_ was renamed July in honor of the Julii family.
 - To account for the extra 0.25 days per year, a leap day was added to February every four years.
 
 The transition was drastic. The year 46 BCE was dubbed the “Year of Confusion” because extra days were inserted to realign the seasons before the new system officially started in 45 BCE.
@@ -60,10 +61,10 @@ With the spread of Christianity later on, the Julian calendar became linked to r
 
 Although the Julian calendar was a remarkable improvement, it slightly overestimated the solar year:
 
-| Year         | Length          |
-| ------------ | --------------- |
-| Julian year  | 365.25 days     |
-| Solar year   | 365.2422 days   |
+| Year        | Length        |
+| ----------- | ------------- |
+| Julian year | 365.25 days   |
+| Solar year  | 365.2422 days |
 
 This tiny discrepancy led to a drift of 1 extra day every 128 years.
 

@@ -1,5 +1,4 @@
 // Single source of truth for everything resume-related.
-// Edit this file to update the site; pages read from it.
 
 export const profile = {
   name: "Mohamed Amine Aydoun",
@@ -9,15 +8,13 @@ export const profile = {
   location: "Amsterdam, Netherlands",
   email: "mohamed.amine.aydoun@gmail.com",
   linkedin: "https://www.linkedin.com/in/mohamed-amine-aydoun-5799b481",
-  // TODO: add your GitHub URL if you want it shown
-  github: "",
-  // Path to a photo in /public. Set to '' to show the initials placeholder instead.
+  github: "https://github.com/Aydoun",
   photo: "/me.jpg",
   headline:
-    "I build and lead frontend for large web products, with more than ten years in the JavaScript ecosystem.",
+    "I build frontends that scale, and help teams build them well. With more than a decade of shipping large web products across various business domains.",
   about: [
-    "I'm a frontend lead based in Rotterdam. I've been shipping web and mobile products since 2014, first as a full-stack engineer in Shenzhen and, since 2018, as a frontend specialist in the Netherlands.",
-    "I like the part of the job where architecture, product and people meet: choosing the right abstractions, keeping large codebases pleasant to work in, and helping engineers around me grow.",
+    "I lead frontend teams in Amsterdam, and I've been turning ideas into shipped web and mobile products since 2014. I started as a full-stack engineer in Shenzhen, learning to build fast in one of the world's fastest-moving tech scenes, then moved to the Netherlands in 2018 to go deep on the frontend.",
+    "The work I enjoy most sits where architecture, product and people meet: finding the abstraction that makes a hard problem feel simple, keeping large codebases a place engineers actually want to work in, and helping the people around me grow into stronger engineers than they were when we started.",
   ],
 };
 
@@ -40,7 +37,6 @@ export type Role = {
 };
 
 // TODO: the LinkedIn profile has no descriptions for the four most recent roles.
-// Add a summary + 2–4 highlights (ideally with outcomes/numbers) for each.
 export const experience: Role[] = [
   {
     company: "PVH Corp.",
