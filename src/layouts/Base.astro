@@ -7,14 +7,17 @@ import { profile } from '../data/resume';
 interface Props {
   title?: string;
   description?: string;
+  /** Override the canonical URL, e.g. for posts first published on Medium. */
+  canonicalUrl?: string;
 }
 
 const {
   title,
   description = `${profile.name}: ${profile.role} in ${profile.location}. ${profile.headline}`,
+  canonicalUrl,
 } = Astro.props;
 const fullTitle = title ? `${title} · ${profile.name}` : `${profile.name} · ${profile.role}`;
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonical = canonicalUrl ?? new URL(Astro.url.pathname, Astro.site).href;
 ---
 
 <!doctype html>
